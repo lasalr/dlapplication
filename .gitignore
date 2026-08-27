@@ -1,5 +1,12 @@
 *.pyc
+__pycache__/
 .ipynb_checkpoints
 */.ipynb_checkpoints/*
 *.pydevproject
 *.project
+
+# Runtime experiment output directories (created by environments/*/experiment.py,
+# named "<experimentName>_<YYYY-MM-DD_HH-MM-SS>") and cached datasets.
+*_[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]_[0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+mnist_pytorch_data/
+.pytest_cache/
